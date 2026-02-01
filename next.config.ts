@@ -1,10 +1,10 @@
-import type { NextConfig } from 'next';
-
-import '@/env/client';
-import '@/env/server';
-
+import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
-	devIndicators: false,
+  transpilePackages: ["@clerk/nextjs"],
+  experimental: {
+    turbo: {
+      enabled: false
+    }
+  }
 };
-
 export default nextConfig;
